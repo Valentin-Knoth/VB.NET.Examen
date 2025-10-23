@@ -1,0 +1,6 @@
+C:\Programacion\Examen\CapaModelo\bin\Debug\CapaModelo.dll
+C:\Programacion\Examen\CapaModelo\bin\Debug\CapaModelo.pdb
+C:\Programacion\Examen\CapaModelo\obj\Debug\CapaModelo.vbproj.AssemblyReference.cache
+C:\Programacion\Examen\CapaModelo\obj\Debug\CapaModelo.vbproj.CoreCompileInputs.cache
+C:\Programacion\Examen\CapaModelo\obj\Debug\CapaModelo.dll
+C:\Programacion\Examen\CapaModelo\obj\Debug\CapaModelo.pdb

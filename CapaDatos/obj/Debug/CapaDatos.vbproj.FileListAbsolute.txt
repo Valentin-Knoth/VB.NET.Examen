@@ -1,0 +1,9 @@
+C:\Programacion\Examen\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Programacion\Examen\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Programacion\Examen\CapaDatos\bin\Debug\CapaModelo.dll
+C:\Programacion\Examen\CapaDatos\bin\Debug\CapaModelo.pdb
+C:\Programacion\Examen\CapaDatos\obj\Debug\CapaDatos.vbproj.AssemblyReference.cache
+C:\Programacion\Examen\CapaDatos\obj\Debug\CapaDatos.vbproj.CoreCompileInputs.cache
+C:\Programacion\Examen\CapaDatos\obj\Debug\CapaDatos.vbproj.Up2Date
+C:\Programacion\Examen\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Programacion\Examen\CapaDatos\obj\Debug\CapaDatos.pdb

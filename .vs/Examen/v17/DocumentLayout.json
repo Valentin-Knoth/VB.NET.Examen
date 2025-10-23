@@ -1,0 +1,293 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Programacion\\Examen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE3B9A4-3BBF-4CE9-A73E-5E27999D8359}|CapaDatos\\CapaDatos.vbproj|c:\\programacion\\examen\\capadatos\\productodal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FEE3B9A4-3BBF-4CE9-A73E-5E27999D8359}|CapaDatos\\CapaDatos.vbproj|solutionrelative:capadatos\\productodal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|C:\\Programacion\\Examen\\examen\\uform_productos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|solutionrelative:examen\\uform_productos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|C:\\Programacion\\Examen\\examen\\uform_productos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|solutionrelative:examen\\uform_productos.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE3B9A4-3BBF-4CE9-A73E-5E27999D8359}|CapaDatos\\CapaDatos.vbproj|C:\\Programacion\\Examen\\capadatos\\ventaitemdal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FEE3B9A4-3BBF-4CE9-A73E-5E27999D8359}|CapaDatos\\CapaDatos.vbproj|solutionrelative:capadatos\\ventaitemdal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|C:\\Programacion\\Examen\\examen\\uform_ventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|solutionrelative:examen\\uform_ventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|C:\\Programacion\\Examen\\examen\\uform_ventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|solutionrelative:examen\\uform_ventas.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|C:\\Programacion\\Examen\\examen\\uform_clientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|solutionrelative:examen\\uform_clientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|C:\\Programacion\\Examen\\examen\\uform_clientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|solutionrelative:examen\\uform_clientes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEE3B9A4-3BBF-4CE9-A73E-5E27999D8359}|CapaDatos\\CapaDatos.vbproj|C:\\Programacion\\Examen\\capadatos\\ventadal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FEE3B9A4-3BBF-4CE9-A73E-5E27999D8359}|CapaDatos\\CapaDatos.vbproj|solutionrelative:capadatos\\ventadal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|C:\\Programacion\\Examen\\examen\\restricciones.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|solutionrelative:examen\\restricciones.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28B6F358-8E46-4307-89E2-D26CD65D3063}|CapaModelo\\CapaModelo.vbproj|C:\\Programacion\\Examen\\capamodelo\\detalleventa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{28B6F358-8E46-4307-89E2-D26CD65D3063}|CapaModelo\\CapaModelo.vbproj|solutionrelative:capamodelo\\detalleventa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28B6F358-8E46-4307-89E2-D26CD65D3063}|CapaModelo\\CapaModelo.vbproj|C:\\Programacion\\Examen\\capamodelo\\venta.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{28B6F358-8E46-4307-89E2-D26CD65D3063}|CapaModelo\\CapaModelo.vbproj|solutionrelative:capamodelo\\venta.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|C:\\Programacion\\Examen\\examen\\uform_clientes.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|solutionrelative:examen\\uform_clientes.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|C:\\Programacion\\Examen\\examen\\uform_ventas.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|solutionrelative:examen\\uform_ventas.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|C:\\Programacion\\Examen\\examen\\uform_productos.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|solutionrelative:examen\\uform_productos.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|C:\\Programacion\\Examen\\examen\\frm_principal.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|solutionrelative:examen\\frm_principal.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|C:\\Programacion\\Examen\\examen\\frm_principal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{574292A6-BC9D-4ABD-803B-DF0713824ED4}|Examen\\CapaPrecentacion.vbproj|solutionrelative:examen\\frm_principal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "uForm_productos.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\Examen\\uForm_productos.vb",
+              "RelativeDocumentMoniker": "Examen\\uForm_productos.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\Examen\\uForm_productos.vb [Dise\u00F1o]",
+              "RelativeToolTip": "Examen\\uForm_productos.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-09T22:39:22.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "uForm_productos.vb",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\Examen\\uForm_productos.vb",
+              "RelativeDocumentMoniker": "Examen\\uForm_productos.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\Examen\\uForm_productos.vb",
+              "RelativeToolTip": "Examen\\uForm_productos.vb",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAmwJMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-09T22:27:25.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductoDAL.vb",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\CapaDatos\\ProductoDAL.vb",
+              "RelativeDocumentMoniker": "CapaDatos\\ProductoDAL.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\CapaDatos\\ProductoDAL.vb",
+              "RelativeToolTip": "CapaDatos\\ProductoDAL.vb",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAwwEwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-10T23:01:41.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VentaItemDAL.vb",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\CapaDatos\\VentaItemDAL.vb",
+              "RelativeDocumentMoniker": "CapaDatos\\VentaItemDAL.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\CapaDatos\\VentaItemDAL.vb",
+              "RelativeToolTip": "CapaDatos\\VentaItemDAL.vb",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-09T23:39:26.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "uForm_ventas.vb",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\Examen\\uForm_ventas.vb",
+              "RelativeDocumentMoniker": "Examen\\uForm_ventas.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\Examen\\uForm_ventas.vb",
+              "RelativeToolTip": "Examen\\uForm_ventas.vb",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAqwNEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-09T22:35:55.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "uForm_clientes.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\Examen\\uForm_clientes.vb",
+              "RelativeDocumentMoniker": "Examen\\uForm_clientes.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\Examen\\uForm_clientes.vb [Dise\u00F1o]",
+              "RelativeToolTip": "Examen\\uForm_clientes.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-08T03:18:39.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "uForm_clientes.vb",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\Examen\\uForm_clientes.vb",
+              "RelativeDocumentMoniker": "Examen\\uForm_clientes.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\Examen\\uForm_clientes.vb",
+              "RelativeToolTip": "Examen\\uForm_clientes.vb",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAtwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-09T22:54:43.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "uForm_ventas.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\Examen\\uForm_ventas.vb",
+              "RelativeDocumentMoniker": "Examen\\uForm_ventas.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\Examen\\uForm_ventas.vb [Dise\u00F1o]",
+              "RelativeToolTip": "Examen\\uForm_ventas.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-09T22:37:54.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VentaDAL.vb",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\CapaDatos\\VentaDAL.vb",
+              "RelativeDocumentMoniker": "CapaDatos\\VentaDAL.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\CapaDatos\\VentaDAL.vb",
+              "RelativeToolTip": "CapaDatos\\VentaDAL.vb",
+              "ViewState": "AgIAADQAAAAAAAAAAIAwwEEAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-10T22:23:47.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Restricciones.vb",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\Examen\\Restricciones.vb",
+              "RelativeDocumentMoniker": "Examen\\Restricciones.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\Examen\\Restricciones.vb",
+              "RelativeToolTip": "Examen\\Restricciones.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-10T05:52:14.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DetalleVenta.vb",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\CapaModelo\\DetalleVenta.vb",
+              "RelativeDocumentMoniker": "CapaModelo\\DetalleVenta.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\CapaModelo\\DetalleVenta.vb",
+              "RelativeToolTip": "CapaModelo\\DetalleVenta.vb",
+              "ViewState": "AgIAAAUAAAAAAAAAAIA0wAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-09T23:40:04.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Venta.vb",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\CapaModelo\\Venta.vb",
+              "RelativeDocumentMoniker": "CapaModelo\\Venta.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\CapaModelo\\Venta.vb",
+              "RelativeToolTip": "CapaModelo\\Venta.vb",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA0wAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-09T23:38:58.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "uForm_clientes.Designer.vb",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\Examen\\uForm_clientes.Designer.vb",
+              "RelativeDocumentMoniker": "Examen\\uForm_clientes.Designer.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\Examen\\uForm_clientes.Designer.vb",
+              "RelativeToolTip": "Examen\\uForm_clientes.Designer.vb",
+              "ViewState": "AgIAACoAAAAAAAAAAAAvwDgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-09T22:31:27.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "uForm_ventas.Designer.vb",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\Examen\\uForm_ventas.Designer.vb",
+              "RelativeDocumentMoniker": "Examen\\uForm_ventas.Designer.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\Examen\\uForm_ventas.Designer.vb",
+              "RelativeToolTip": "Examen\\uForm_ventas.Designer.vb",
+              "ViewState": "AgIAAOsAAAAAAAAAAAAcwPIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-09T22:50:14.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "uForm_productos.Designer.vb",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\Examen\\uForm_productos.Designer.vb",
+              "RelativeDocumentMoniker": "Examen\\uForm_productos.Designer.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\Examen\\uForm_productos.Designer.vb",
+              "RelativeToolTip": "Examen\\uForm_productos.Designer.vb",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAvwGMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-09T22:31:50.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frm_principal.Designer.vb",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\Examen\\frm_principal.Designer.vb",
+              "RelativeDocumentMoniker": "Examen\\frm_principal.Designer.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\Examen\\frm_principal.Designer.vb",
+              "RelativeToolTip": "Examen\\frm_principal.Designer.vb",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAAAA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-09T22:28:56.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frm_principal.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Programacion\\Examen\\Examen\\frm_principal.vb",
+              "RelativeDocumentMoniker": "Examen\\frm_principal.vb",
+              "ToolTip": "C:\\Programacion\\Examen\\Examen\\frm_principal.vb [Dise\u00F1o]",
+              "RelativeToolTip": "Examen\\frm_principal.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-09T22:28:48.399Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
